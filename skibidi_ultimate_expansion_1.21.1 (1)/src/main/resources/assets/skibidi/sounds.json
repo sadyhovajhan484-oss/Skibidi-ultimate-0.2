@@ -1,0 +1,8 @@
+{
+  "laser_fire": { "sounds": [ "skibidi:laser_fire" ] },
+  "rocket_launch": { "sounds": [ "skibidi:rocket_launch" ] },
+  "bunker_door_open": { "sounds": [ "skibidi:bunker_door_open" ] },
+  "scientist_intro": { "sounds": [ "skibidi:scientist_intro" ] },
+  "base_liberated": { "sounds": [ "skibidi:base_liberated" ] },
+  "alliance_horn": { "sounds": [ "skibidi:alliance_horn" ] }
+}

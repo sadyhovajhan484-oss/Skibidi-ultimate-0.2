@@ -1,0 +1,6 @@
+{
+  "type": "skibidi:captured_camera_base",
+  "biomes": "#minecraft:is_overworld",
+  "step": "surface_structures",
+  "spawn_overrides": {}
+}

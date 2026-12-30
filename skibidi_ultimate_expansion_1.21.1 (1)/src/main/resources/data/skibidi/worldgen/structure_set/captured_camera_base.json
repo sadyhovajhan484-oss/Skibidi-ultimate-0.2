@@ -1,0 +1,4 @@
+{
+  "structures": [ { "structure": "skibidi:captured_camera_base", "weight": 1 } ],
+  "placement": { "type": "minecraft:random_spread", "spacing": 96, "separation": 48, "salt": 88442211 }
+}

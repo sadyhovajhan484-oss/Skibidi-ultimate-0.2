@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 3,
+      "entries": [
+        { "type": "minecraft:item", "name": "skibidi:titan_camera_heart", "weight": 3 },
+        { "type": "minecraft:item", "name": "skibidi:gman_core_artifact", "weight": 4 },
+        { "type": "minecraft:item", "name": "skibidi:parasite_lab_artifact", "weight": 4 },
+        { "type": "minecraft:item", "name": "skibidi:sonic_resonator", "weight": 6 }
+      ]
+    }
+  ]
+}
